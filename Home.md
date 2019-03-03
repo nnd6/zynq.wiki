@@ -6,5 +6,5 @@ Welcome to the zynqberry wiki!
 
 * zynq: fqgaチップ -- Xilinx Zynq-7010  
     zynqを搭載したSoC
-    - zynqberry: Trenz -- rasberry pi 互換
+    - zynqberry[TE0726]: Trenz -- rasberry pi 互換
     - pynq-z1: Digilent -- python サポート充実
