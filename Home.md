@@ -4,8 +4,8 @@ Welcome to the zynqberry wiki!
 
 購入: zynqberry
 
-* zynq: fqgaチップ -- Xilinx Zynq-7010  
+* zynq: SoC(fpga+Cortex A9(×2)) -- Xilinx Zynq-7010  
     pythonサポートフレームワークPYNQを提供  
-    - zynq+ARM を搭載したSoC
+    - zynq を搭載したボード
         * zynqberry[TE0726]: Trenz -- rasberry pi 互換
-        * pynq-z1: Digilent -- python サポート充実
+        * pynq-z1(2016-): Digilent -- python サポート充実
