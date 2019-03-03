@@ -1,4 +1,6 @@
 Welcome to the zynqberry wiki!
+##### Links: [FPGAの部屋][1]
+[1]:http://marsee101.blog19.fc2.com/
 
 [[未整理]]
 
