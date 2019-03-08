@@ -6,6 +6,18 @@ Welcome to the zynqberry wiki!
 [4]:http://www.pynq.io/board.html
 [[未整理]]
 
+zynqberryを買ったが、Linuxからの連携のハードルが高い
+PYNQ(project)が動くとPython経由でプログラムでき楽らしい
+ことが判ってきた
+ただ zynqberryではPYNQのイメージが見つけられなかった
+自分で構築はハードルが高い
+
+PYNQを検討
+--------
+Pynq: Soc() --
+  
+#### [Pynq Getting Started](https://pynq.readthedocs.io/en/v2.0/getting_started.html)
+
 購入: zynqberry
 
 * zynq: SoC(fpga+Cortex A9(×2)) -- Xilinx Zynq-7010  
