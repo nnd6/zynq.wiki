@@ -1,5 +1,5 @@
 Welcome to the zynqberry wiki!
-##### Links: \[[FPGAの部屋][1]\] | \[[特電][2]([サポート掲示板][3])\] | \[[PYNQ][4]\]
+##### Links: \[[FPGAの部屋][1]\] | \[[特電][2]([サポート掲示板][3])\] | \[[PYNQ][4]\] | \[[polyphony]\]
 [1]:http://marsee101.blog19.fc2.com/
 [2]:https://www.trenz.jp/tutorial/index.html
 [3]:https://www.tokudenkairo.co.jp/login2/forum.php
@@ -17,6 +17,20 @@ PYNQを検討
 Pynq: Soc() --
   
 #### [Pynq Getting Started](https://pynq.readthedocs.io/en/v2.0/getting_started.html)
+
+CPU側との連携は PYNQ Overlays という仕組みを使う
+
+Pythonコードを OSSのpolyphonyで HDL?化
+CPU側で動くPythonから importすれば呼び出せる
+
+##### Polyphonyのインストール
+`pip install polyphony`
+##### 例1 [PYNQ-Z1のOverlay読み込みとPythonからのFPGA PLの制御](http://todotani.cocolog-nifty.com/blog/2017/01/pynq-z1overlayp.html)
+##### 使い方例 https://feynman.hatenablog.com/entry/2018/12/22/115738
+```
+import polyphony
+
+
 
 購入: zynqberry
 ---------------
