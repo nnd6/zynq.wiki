@@ -19,7 +19,7 @@ Pynq: Soc() --
 #### [Pynq Getting Started](https://pynq.readthedocs.io/en/v2.0/getting_started.html)
 
 購入: zynqberry
-
+---------------
 * zynq: SoC(fpga+Cortex A9(×2)) -- Xilinx Zynq-7010  
     pythonサポートフレームワークPYNQを提供  
     - zynq を搭載したボード
