@@ -6,10 +6,10 @@ Welcome to the zynqberry wiki!
 [4]:http://www.pynq.io/board.html
 [[未整理]]
 
-zynqberryを買ったが、Linuxからの連携のハードルが高い
+zynqberryを買ったが、Linuxからの連携のハードルが高い   
 PYNQ(project)が動くとPython経由でプログラムでき楽らしい
-ことが判ってきた
-ただ zynqberryではPYNQのイメージが見つけられなかった
+ことが判ってきた  
+ただ zynqberryではPYNQのイメージが見つけられなかった  
 自分で構築はハードルが高い
 
 PYNQを検討
