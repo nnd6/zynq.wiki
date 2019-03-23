@@ -31,7 +31,7 @@ CPU側で動くPythonから importすれば呼び出せる
 ##### 使い方例 https://feynman.hatenablog.com/entry/2018/12/22/115738
 ```
 import polyphony
-
+```
 
 
 購入: zynqberry
@@ -41,3 +41,9 @@ import polyphony
     - zynq を搭載したボード
         * zynqberry[TE0726]: Trenz -- rasberry pi 互換
         * pynq-z1(2016-): Digilent -- python サポート充実
+
+memo
+---
+* OCM: On Chip Memory
+* SCU: Snooping control unit -- キャッシュ一貫性を維持
+* ACP: Accelerator coherency port -- PL部上のeMMCとDRAM間のDMA転送でのキャッシュコヒーレンシを維持, PL-PSの高速データ転送のために使う
