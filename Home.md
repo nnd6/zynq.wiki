@@ -22,6 +22,7 @@ CPU側との連携は PYNQ Overlays という仕組みを使う
 
 Pythonコードを OSSのpolyphonyで HDL?化
 CPU側で動くPythonから importすれば呼び出せる
+-- カスタムpythonライブラリも作れるようだが 結局 PS-PLのインターフェースが壁？
 
 ##### Polyphonyのインストール
 `pip install polyphony`
@@ -47,3 +48,4 @@ memo
 * OCM: On Chip Memory
 * SCU: Snooping control unit -- キャッシュ一貫性を維持
 * ACP: Accelerator coherency port -- PL部上のeMMCとDRAM間のDMA転送でのキャッシュコヒーレンシを維持, PL-PSの高速データ転送のために使う
+* SMC: Static Memory Controller 
