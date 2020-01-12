@@ -12,6 +12,11 @@ PYNQ(project)が動くとPython経由でプログラムでき楽らしい
 ただ zynqberryではPYNQのイメージが見つけられなかった  
 自分で構築はハードルが高い
 
+2020.01.12
+Linuxのfpgaサポート情報: FPGA Region - https://qiita.com/ikwzm/items/7e90f0ca2165dbb9a577
+
+---
+
 PYNQを検討
 --------
 Pynq: Soc() --
