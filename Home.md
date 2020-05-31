@@ -29,6 +29,8 @@ Pythonコードを OSSのpolyphonyで HDL?化
 CPU側で動くPythonから importすれば呼び出せる
 -- カスタムpythonライブラリも作れるようだが 結局 PS-PLのインターフェースが壁？
 
+### [PYNQについて調査中　 - Pythonを使ってFPGAでDeep Learningをしよう@nonbiri15](https://qiita.com/nonbiri15/items/dcb228f564c5d4944ea6)
+
 ##### Polyphonyのインストール
 `pip install polyphony`
 ##### 例1 [PYNQ-Z1のOverlay読み込みとPythonからのFPGA PLの制御](http://todotani.cocolog-nifty.com/blog/2017/01/pynq-z1overlayp.html)
