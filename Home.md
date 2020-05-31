@@ -17,9 +17,11 @@ Linuxのfpgaサポート情報: FPGA Region - https://qiita.com/ikwzm/items/7e90
 
 ---
 
-PYNQを検討
+PYNQ-Z1を検討
 --------
-Pynq: Soc() --
+Pynq-Z1: Soc() --
+Arty Z7がハードウェア互換らしい
+Pynq-Z2(raspberry piコネクタ搭載) も出た
   
 #### [Pynq Getting Started](https://pynq.readthedocs.io/en/v2.0/getting_started.html)
 
