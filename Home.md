@@ -34,7 +34,7 @@ CPU側で動くPythonから importすれば呼び出せる
 ##### 例1 [PYNQ-Z1のOverlay読み込みとPythonからのFPGA PLの制御](http://todotani.cocolog-nifty.com/blog/2017/01/pynq-z1overlayp.html)
 ##### 例2 [PYNQ-Z1でカスタムIP作成してLEDチカ](https://qiita.com/kamotsuru/items/0a04bd696006880b4e68)
 ##### 例3 [FPGAでDeep Learningしてみる](https://qiita.com/ykshr/items/6c8cff881a200a781dc3)  
-      ありもののPL回路を使っているだけ
+ありもののPL回路を使っているだけ
 
 ##### 使い方例 https://feynman.hatenablog.com/entry/2018/12/22/115738
 ```
