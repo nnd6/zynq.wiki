@@ -10,9 +10,16 @@ zynqberryを買ったが、Linuxからの連携のハードルが高い
 PYNQ(project)が動くとPython経由でプログラムでき楽らしい
 ことが判ってきた  
 ただ zynqberryではPYNQのイメージが見つけられなかった  
-自分で構築はハードルが高い
+自分で構築はハードルが高い  
+↑  
+2021.01.07 更新
+----------
+Pynq on zynqberryの情報があった！  
+https://forum.trenz-electronic.de/index.php?topic=1233.0  
+以前調べたときから ほんの少し後…
 
 2020.01.12
+----------
 Linuxのfpgaサポート情報: FPGA Region - https://qiita.com/ikwzm/items/7e90f0ca2165dbb9a577
 
 ---
