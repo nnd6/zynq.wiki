@@ -4,6 +4,8 @@ Welcome to the zynqberry wiki!
 [2]:https://www.trenz.jp/tutorial/index.html
 [3]:https://www.tokudenkairo.co.jp/login2/forum.php
 [4]:http://www.pynq.io/board.html
+
+[[Pynq]].local 
 [[未整理]]
 
 zynqberryを買ったが、Linuxからの連携のハードルが高い   
