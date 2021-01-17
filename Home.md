@@ -1,5 +1,5 @@
 Welcome to the zynqberry wiki!
-##### Links: \[[FPGAの部屋][1]\] | \[[特電][2]([サポート掲示板][3])\] | \[[PYNQ][4]\] | \[[polyphony] \] | \[[vivado基本] \] |  
+##### Links: \[[FPGAの部屋][1]\] | \[[特電][2]([サポート掲示板][3])\] | \[[PYNQ][4]\] | \[[[polyphony]]\] | \[[[vivado基本]]\] |  
 [1]:http://marsee101.blog19.fc2.com/
 [2]:https://www.trenz.jp/tutorial/index.html
 [3]:https://www.tokudenkairo.co.jp/login2/forum.php
