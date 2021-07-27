@@ -7,6 +7,11 @@ pynq resource
 * https://github.com/topics/pynq?o=desc&s=updated
 * [pytorch](https://github.com/manoharvhr/PYNQ-Torch)
 
+参考になりそうな実例/手順を書いたページ
+--------------------------
+* 自作PLをpythonから呼び出す  
+  https://spend-carefree.hatenablog.com/entry/2020/10/26/234859 [2020/10/26]
+
 my pynq z2
 ---------
 * torchをビルド -- 3日ほどかかった
