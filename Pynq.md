@@ -11,6 +11,8 @@ pynq resource
 --------------------------
 * 自作PLをpythonから呼び出す  
   https://spend-carefree.hatenablog.com/entry/2020/10/26/234859 [2020/10/26]
+* pynqで hdmi::X-serverを動かす時の 参考になりそうなページ(zyboでの手順)  
+   https://bravo-fpga.blogspot.com/2016/12/zybo26-linux-simple-frame-buffer-x.html
 
 my pynq z2
 ---------
