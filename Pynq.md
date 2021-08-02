@@ -29,6 +29,9 @@ my pynq z2
    - pynq z2 image書き直し  
      ⇒ usb cameraキャプチャ確認
    - torchビルド上書き
+* COM設定  
+  (多分) Vivadoなどxilinxのsdkを入れていないPCでは comとして認識されない。  
+  [ここ](https://ftdichip.com/drivers/vcp-drivers/)のドライバで動く[^L1]
 * WiFi設定  
   設定は下記のとおりだが **安定しない**  
   数分すると接続がはまり込む
@@ -52,3 +55,4 @@ my pynq z2
       ```
 
      
+[^L1]: https://qiita.com/sachioksg/items/df287e1a9766b07ec56a
