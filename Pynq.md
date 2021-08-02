@@ -29,3 +29,23 @@ my pynq z2
    - pynq z2 image書き直し  
      ⇒ usb cameraキャプチャ確認
    - torchビルド上書き
+* WiFi設定  
+  1. wifiドングルの認識確認  
+     `sudo iwconfig`  
+     これで wlan0(とかwlan1とか) 表示されれば認識されている
+  2. アクセスポイントの記述  
+     `/etc/wpa_supplicant/wpa_supplicant.conf`  
+     passphraseを暗号化して記述するには…  
+     `wpa_passphrase 'アクセスポイント名' > /etc/wpa_supplicant/wpa_supplicant.conf`  
+     ここでパスフレーズを入力する  
+  3. interface (wlan0) 設定  
+     `/etc/network/interface.d/wlan0`を作成.  
+     こんな感じ
+      ```
+      auto wlan0
+      allow-hotplug wlan0
+      iface wlan0 inet dhcp
+      wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+      ```
+
+     
