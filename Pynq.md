@@ -30,6 +30,9 @@ my pynq z2
      ⇒ usb cameraキャプチャ確認
    - torchビルド上書き
 * WiFi設定  
+  設定は下記のとおりだが **安定しない**  
+  数分すると接続がはまり込む
+
   1. wifiドングルの認識確認  
      `sudo iwconfig`  
      これで wlan0(とかwlan1とか) 表示されれば認識されている
