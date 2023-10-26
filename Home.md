@@ -6,9 +6,12 @@ Welcome to the zynqberry wiki!
 [3]:https://www.tokudenkairo.co.jp/login2/forum.php
 [4]:http://www.pynq.io/board.html
 
+http://www.iiaf/asfdsadf
+
+
 pynq_z2
 =======
-
+[[new page]]
 
 [[Pynq]].local 
 [[未整理]]
