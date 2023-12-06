@@ -8,6 +8,7 @@ Welcome to the zynqberry wiki!
 
 http://www.iiaf/asfdsadf
 
+★ ここのzynqの説明わかりやすい: https://www.acri.c.titech.ac.jp/wordpress/archives/8137
 
 pynq_z2
 =======
